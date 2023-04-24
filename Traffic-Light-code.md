@@ -23,15 +23,19 @@ void loop(){
 void changeLights(){
   digitalWrite(green, LOW);
   digitalWrite(yellow, HIGH);
-
+  delay(3000);
+  
   digitalWrite(yellow, LOW);
   digitalWrite(red, HIGH);
-
+  delay(5000);
+  
   digitalWrite(yellow, HIGH);
-
+  delay(2000);
+  
   digitalWrite(yellow, LOW);
   digitalWrite(red, LOW);
-  digitalWrite(green, HIGH):
+  digitalWrite(green, HIGH);
+  delay(3000);
 }
 
 ``
