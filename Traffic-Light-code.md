@@ -1,4 +1,10 @@
 Diego, Erik
+
+
+![image](https://user-images.githubusercontent.com/131681394/234020087-759325f2-1237-49b0-9313-27ed2f7dd763.png)
+
+
+
 ````
 int red = 10;
 int yellow = 9;
@@ -34,4 +40,4 @@ void changeLights(){
 
 
 
-![image](https://user-images.githubusercontent.com/131681394/234020087-759325f2-1237-49b0-9313-27ed2f7dd763.png)
+
