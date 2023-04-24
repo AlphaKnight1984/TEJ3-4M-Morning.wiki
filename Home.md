@@ -1,7 +1,5 @@
 Diego, Erik
-
-````
-int red = 10;
+``int red = 10;
 int yellow = 9;
 int green = 8;
 
@@ -28,6 +26,9 @@ void changeLights(){
   digitalWrite(red, LOW);
   digitalWrite(green, HIGH):
 }
+
+``
+
 
 
 
