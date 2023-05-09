@@ -41,7 +41,10 @@ void changeLights(){
 ``
 
 
-When we finished the code the board didn't do the complete code it was just stuck on red, we pondered on this issue till Erik figured out that we didn't uploaded the code 
+When we finished the code the board didn't do the complete code 
+it was just stuck on red, we pondered on this issue we checked
+if the wiring was off it the lights were either burnt out or 
+placed wrong till Erikfigured out that we didn't uploaded the code 
 
 
 
